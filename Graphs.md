@@ -77,7 +77,7 @@ Example:
 
 Example:
 
-var jsonData = $.ajax({
+        var jsonData = $.ajax({
             url: "/Caches/GetLatestGraph/1",
             dataType: "json",
             async: false
